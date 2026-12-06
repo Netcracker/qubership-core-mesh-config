@@ -1,10 +1,12 @@
 ---
 ISTIO_PRIVATE_GATEWAY_NAME: private-gateway
 ISTIO_PUBLIC_GATEWAY_NAME: public-gateway
+INTERNAL_FALLBACK_GATEWAY_NAME: internal-fallback-gateway
 
 PUBLIC_SERVICE_NAME: "public-gateway-service"
 PRIVATE_SERVICE_NAME: "private-gateway-service"
 INTERNAL_SERVICE_NAME: "internal-gateway-service"
+INTERNAL_FALLBACK_SERVICE_NAME: internal-fallback-gateway-istio
 
 PRIVATE_GW_ROUTE_NAME: fallback-to-private-gateway
 PUBLIC_GW_ROUTE_NAME: fallback-to-public-gateway
